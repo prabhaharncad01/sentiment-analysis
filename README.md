@@ -1,2 +1,2 @@
 # sentiment-analysis
-sentiment analysis using rnn 
+sentiment, email spam detection, Banking fraud detection analysis using rnn 
